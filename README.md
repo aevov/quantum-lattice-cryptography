@@ -20,7 +20,7 @@ through one binary and one text format; see [`qns/INTEGRATION.md`](qns/INTEGRATI
 
 ## Preconditions
 
-[Quantum Lattice Cryptography Pre-requisites]: ([https://github.com/aevov/quantum-internet/blob/main/DELINEATION.md](https://github.com/aevov/auf-papers/blob/master/papers-2026-10-12/geometric-reasoning-impossibility-paper.pdf])
+Quantum Lattice Cryptography pre-requisites: the quantum internet versus quantum web boundary in [quantum-internet/DELINEATION.md](https://github.com/aevov/quantum-internet/blob/main/DELINEATION.md), and the dated geometric-reasoning paper at [auf-papers/papers-2026-10-12/geometric-reasoning-impossibility-paper.pdf](https://github.com/aevov/auf-papers/blob/master/papers-2026-10-12/geometric-reasoning-impossibility-paper.pdf).
 
 
 
@@ -313,3 +313,25 @@ and adds no claim of its own. It names RFC 9955 §3.3 (July 2026) and ePrint 201
 prior art the rule in [The rule](#the-rule) is read against, and it labels each statement as a specification,
 as a row graded by a test and a mutant in this tree, or as a report whose evidence sits outside this
 repository.
+
+## The settlement credential this record layer serves
+
+[aevov/aevcoin](https://github.com/aevov/aevcoin) designates AevCoin, ticker AEV, with Proof-of-Coherence
+consensus, a 21,000,000 supply cap at 6 decimals, and a record layer stated as BIP-340 Schnorr over secp256k1
+paired with an ML-DSA-65 half. That pairing is the one [The rule](#the-rule) defines and the 15 test rows and 5
+mutants in this tree grade. The credential record names this repository twice: in the bullet "Record layer this
+designation binds transactions to" under
+[Relationship to the rest of the estate](https://github.com/aevov/aevcoin/blob/b92659903ad45ac8970afb9da376ca416bd764c7/README.md#relationship-to-the-rest-of-the-estate),
+and in `src/facts.json` at `canonical.record_layer` and `links.qnc`.
+
+Dates read from the GitHub API on 2026-12-13T00:41Z, the same anonymous client `PROVENANCE.md` prints: the
+repository was created 2026-12-12T22:29:27Z, its first commit `28c9826fe069694a2ee09e31510082273ce806dc` is dated
+2026-12-12T22:29:38Z, and the tip `b92659903ad45ac8970afb9da376ca416bd764c7` is dated 2026-12-12T22:37:45Z. The
+designation date that record publishes is 2026-12-12. It carries 13 designated properties, 8 claims read against
+published code, and 4 superseded identities, each listed against the dated surface it was read from.
+
+What passes between the two records is a rule and a name, not a figure. That repository states supply, issuance and
+supersession, and no signature implementation, no test row and no mutant. This repository states the binding, its
+tests and its mutants, and no supply, no issuance rule, no price and no valuation. To check the credential's
+properties, read them at the pinned commit above; to check the binding, run the commands under
+[Build](#build) against a clone of this tree.

@@ -271,3 +271,39 @@ Both gate instruments were re-run after the edits and read as they did before th
 `sh tools/provenance-check.sh` grades 4 rows OK and skips the two `cr8OS-complete-quantum` commit dates that
 are not reachable from a public clone, and `sh tools/teeth-sweep.sh` kills M1-M5 with their own rows and
 reports `CONTROL-restored GREEN 15`.
+
+## AevCoin relation and the line-anchor reads, 2026-12-13
+
+`README.md` gained one section, "The settlement credential this record layer serves", and its
+`Preconditions` line was rewritten in place, one line for one line, because the nested link brackets there had
+made the cited PDF unreachable. The file is 337 lines. Every line number below 290 is the number it had at
+`ceb7182`, so the anchors `README.md:71`, `README.md:280-284` and `README.md:290` still select the text the
+Hugging Face Space quotes, and `head -n 66 PROVENANCE.md | sha256sum` still reads
+`4400e9ea04f9ca12208707df1d0a13014fdc4417a5c86c9317b6fe83dcd5da04`.
+
+The prefix digest the 2026-12-12 note records needs its commit named, and this is the read for each revision:
+
+| Commit | Command | `head -n 290 README.md \| sha256sum` |
+|---|---|---|
+| `20c77d4` | `git show 20c77d4:README.md \| head -n 290 \| sha256sum` | `3e7ae4ca294278c4a281e953545c6bff0ca8ab42293832b997618dfc881d4e48` — the value recorded on 2026-12-12, in a 307-line file |
+| `ceb7182` | `git show ceb7182:README.md \| head -n 290 \| sha256sum` | `15881171e191a29ee48ae86807064c18459457676fa6368954e09b512e3f7095` |
+| this commit | `head -n 290 README.md \| sha256sum` | `fb68a6f3f80b23319e7b7a0011dc3b538e8c8919b36945f3247ecd465fd69e4d` |
+
+The change between the first two rows is not this note's edit. `ceb7182` ("Name the position the lineage section
+rests on") added 8 lines inside `Lineage`, which is above those anchors, so `README.md:NN` links that resolve
+against a moving `main` started pointing 8 lines early at that commit. The seven Space pages carry 20 such links,
+each written as `README.md:A-B` with a `#LA` fragment. They are being re-pointed to a commit, and the numbers a
+reader should expect are the recorded number plus 8 through line 290.
+
+The credential dates in that new section were read the same way as every row above them, from an anonymous client
+on 2026-12-13T00:41Z:
+
+```sh
+curl -s https://api.github.com/repos/aevov/aevcoin            # created_at 2026-12-12T22:29:27Z
+curl -s "https://api.github.com/repos/aevov/aevcoin/commits"  # b9265990 at 2026-12-12T22:37:45Z, 28c9826f at 22:29:38Z
+```
+
+`sh tools/provenance-check.sh` after these edits: 4 rows OK, 2 skipped as unreachable from a public clone.
+`sh tools/teeth-sweep.sh` after these edits: M1 to M5 each killed on its own named row, `CONTROL-restored
+GREEN 15`. No code, test or build file changed in this commit; `git diff --numstat` reads 23 additions and 1
+deletion in `README.md`, and additions only in this file.
