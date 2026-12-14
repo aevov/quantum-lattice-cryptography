@@ -52,6 +52,26 @@ The condition set that carries the position into a checkable form is
 [aevov/physics-of-intelligence](https://github.com/aevov/physics-of-intelligence). The derivation runs from that
 position to the conditions to the substrate, and this repository is a specification rung on it.
 
+The platform that rung sits on carries a designation of its own, published as
+[aevov/opensi](https://github.com/aevov/opensi) and directed on 14 December 2026. Its
+[DESIGNATION.md](https://github.com/aevov/opensi/blob/ec442ce2111a04d607ee997af6a224718d6d098e/DESIGNATION.md) is
+read at commit `ec442ce2111a04d607ee997af6a224718d6d098e` as 3,901 bytes hashing to sha256
+`8c131ce544d0ce36a6770ad023556a11e17b3d652fba2472f3130a9f7d55f421`, and the copy served from
+`raw.githubusercontent.com/aevov/opensi/main/DESIGNATION.md` read the same bytes and the same digest on
+2026-12-14. The record is carried as pages at
+[spaces/wpwakanda/opensi](https://huggingface.co/spaces/wpwakanda/opensi), served as
+[index.html](https://wpwakanda-opensi.static.hf.space/index.html) and
+[conditions.html](https://wpwakanda-opensi.static.hf.space/conditions.html). That record states the name's own
+route as the layer this crate signs records for, and states that a conventional browser does not perform that
+resolution. The relation here is between a requirement and the class it is imposed on: this record states what the
+substrate requires cryptographically — the ML-DSA-65 and BIP-340 binding [The rule](#the-rule) defines,
+with the 15 test rows and the 5-mutant sweep that grade it — and Open SI states the substrate class those
+requirements are imposed on. The designation grants this crate no capability claim. The `No. Not yet.` row of the
+Status table below stands unchanged by it, and the class the designation names is graded in its own condition
+record rather than here. What that record publishes is a definition with a status on every row, not an enforceable
+exclusion, and it states there that general, commercial and political use of the words "open" and "SI" by others is
+not contested.
+
 ## Visibility and licence
 
 This repository is public to read. That is not a licence grant, and the distinction matters here.
