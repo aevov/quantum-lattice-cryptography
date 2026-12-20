@@ -107,7 +107,7 @@ split as SKIP rows when no cr8OS checkout is reachable.
 The row above bounds the reach of these tests; it does not state the status of the architecture they
 instrument. This crate runs the RustCrypto `ml-dsa` path, and the base-20 qudit formulation — the
 lattice operation expressed as H₂₀ kinetics rather than as matrix arithmetic over a finite field — is
-phase 1 of [`qns/ROADMAP.md`](qns/ROADMAP.md), graded by its own rows when it lands. That formulation is
+phase 2 of [`qns/ROADMAP.md`](qns/ROADMAP.md), graded by its own rows when it lands. That formulation is
 not a future aspiration of this repository: it is Quantum Mirror Theory's carrier, dated at Zenodo
 `10.5281/zenodo.18407686` in the record below, and it is what the estate's quantum-native claims rest
 on together with Resonance Physics (`10.5281/zenodo.18913463`) and the AFT compression engines. Quote

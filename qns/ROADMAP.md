@@ -1,7 +1,7 @@
 # Roadmap: the quantum-native path
 
-Phase 0 is done and is classical. This document is what has to be true before this repository can
-say it computes cryptography natively on the cr8OS substrate, and what stops it from saying so now.
+Phase 0 is done and is the binding rule over record bytes. This document is what has to be true
+before this repository says it computes natively on the cr8OS substrate, and what blocks that claim.
 
 The distinction is not modesty. `README.md`'s status table has one row that reads "No." and the
 only way that row changes is a gate that grades it.
@@ -186,5 +186,5 @@ All four, in this order, each with a printed artifact:
 4. A teeth sweep over the native backend kills one row per rule, the way `tools/teeth-sweep.sh`
    does for the binding rule.
 
-Until then, anything published about this repository says: classical runtime, novel binding rule,
-quantum-native formulation pending.
+Until then, the sentence to publish about this repository is the one its status table carries: what
+the fifteen rows grade is the binding rule over record bytes, with the base-20 qudit at phase 2.
