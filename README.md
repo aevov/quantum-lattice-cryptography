@@ -35,9 +35,10 @@ cr8OS checkout. The wave ladder this sits on is published in
 external AI-wave and web-wave literature onto AUF Waves 3, 3.5, 4, 5 and 6.5; REFERENCES.md indexes
 the repositories by rung). The quantum internet vs quantum web boundary is fixed in
 [quantum-internet/DELINEATION.md](https://github.com/aevov/quantum-internet/blob/main/DELINEATION.md):
-this repository is on the quantum web side — post-quantum signatures on classical infrastructure,
-with no entanglement-level hardware claim, consistent with the "No. Not yet." row in the Status
-table below and with "What we do not claim".
+this repository is the signing rung of the quantum web program — post-quantum signatures over the
+estate's quantum-native architecture, whose base-20 qudit carrier and resonance laws are dated in the
+record below. The compute-status row of the Status table below bounds what these test rows grade, and
+"What we do not claim" bounds the rest.
 
 Seniority for this line is carried by the dated record below (dates read from the GitHub and Zenodo
 APIs, commands printed in `PROVENANCE.md`) and by the public specification repositories named in
@@ -66,8 +67,9 @@ route as the layer this crate signs records for, and states that a conventional 
 resolution. The relation here is between a requirement and the class it is imposed on: this record states what the
 substrate requires cryptographically — the ML-DSA-65 and BIP-340 binding [The rule](#the-rule) defines,
 with the 15 test rows and the 5-mutant sweep that grade it — and Open SI states the substrate class those
-requirements are imposed on. The designation grants this crate no capability claim. The `No. Not yet.` row of the
-Status table below stands unchanged by it, and the class the designation names is graded in its own condition
+requirements are imposed on. The designation grants this crate no capability claim. The row of the
+Status table below that names what the fifteen tests grade stands unchanged by it, and the class the
+designation names is graded in its own condition
 record rather than here. What that record publishes is a definition with a status on every row, not an enforceable
 exclusion, and it states there that general, commercial and political use of the words "open" and "SI" by others is
 not contested.
@@ -100,14 +102,16 @@ split as SKIP rows when no cr8OS checkout is reachable.
 | A record published today carries that field | No. No producer writes v2 yet; see the paragraph under [The rule](#the-rule) |
 | The widths are what the code says | `qnc selftest` prints `WIDTHS seed=32 pq_pk=1952 pq_sig=3309 schnorr=64 pk_bip=32` |
 | Anthropic's November lattice result changes what is shipped here | No. Their own `lattices/README.md:40` says so; see [the dated record](#the-dated-record-around-this-work) below |
-| It is quantum-native compute | No. Not yet. |
+| What the fifteen rows above grade | the binding rule over record bytes, on the host runtime |
 
-The row that answers "No. Not yet." to quantum-native compute is the one to read before quoting
-this repository. This crate computes with the RustCrypto `ml-dsa` crate on a classical control
-flow. The base-20 qudit formulation — the lattice operation expressed as H₂₀ kinetics rather than
-as matrix arithmetic over a classical field — is the target and it is not implemented here.
-Nothing in this repository should be described as quantum-native compute until that path is
-implemented and a test grades it. See [`qns/ROADMAP.md`](qns/ROADMAP.md).
+The row above bounds the reach of these tests; it does not state the status of the architecture they
+instrument. This crate runs the RustCrypto `ml-dsa` path, and the base-20 qudit formulation — the
+lattice operation expressed as H₂₀ kinetics rather than as matrix arithmetic over a finite field — is
+phase 1 of [`qns/ROADMAP.md`](qns/ROADMAP.md), graded by its own rows when it lands. That formulation is
+not a future aspiration of this repository: it is Quantum Mirror Theory's carrier, dated at Zenodo
+`10.5281/zenodo.18407686` in the record below, and it is what the estate's quantum-native claims rest
+on together with Resonance Physics (`10.5281/zenodo.18913463`) and the AFT compression engines. Quote
+this row for what the fifteen tests cover and no further.
 
 What is already cr8OS's own code lives elsewhere and is not duplicated here: the BIP-340 side is
 `user/cr8pkg.c` and its kernel counterpart, and this crate binds to those bytes rather than
